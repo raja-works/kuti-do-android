@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Large Background Text "ZYB E NAL" style -->
+    <group android:alpha="0.15">
+        <path
+            android:fillColor="#000000"
+            android:pathData="M20,25 L35,25 L35,30 L20,30 Z M20,40 L35,40 L35,45 L20,45 Z" /> <!-- Z -->
+        <path
+            android:fillColor="#000000"
+            android:pathData="M20,60 L25,60 L25,85 L40,85 L40,90 L20,90 Z" /> <!-- L -->
+        <path
+            android:fillColor="#000000"
+            android:pathData="M70,25 L85,25 L85,30 L70,30 Z M70,40 L85,40 L85,45 L70,45 Z" /> <!-- E -->
+    </group>
+
+    <!-- Brush Handle -->
+    <path
+        android:fillColor="#454545"
+        android:pathData="M48.5,58.5 L84.5,22.5 C86,21 88,21 89.5,22.5 L93.5,26.5 C95,28 95,30 93.5,31.5 L57.5,67.5 Z" />
+
+    <!-- Brush Collar -->
+    <path
+        android:fillColor="#333333"
+        android:pathData="M44.5,62.5 L57.5,67.5 L52.5,72.5 L39.5,67.5 Z" />
+
+    <!-- Brush Tip -->
+    <path
+        android:fillColor="#333333"
+        android:pathData="M44.5,62.5 L39.5,67.5 C34.5,72.5 28.5,82.5 32.5,91.5 C34.5,95.5 40.5,97.5 45.5,93.5 C54.5,86.5 60.5,77.5 57.5,67.5 L44.5,62.5" />
+
+    <!-- Decorative dots near tip -->
+    <group android:translateX="65" android:translateY="65">
+        <path android:fillColor="#333333" android:pathData="M0,0 h3 v3 h-3 z M6,-4 h3 v3 h-3 z M-4,6 h3 v3 h-3 z" />
+    </group>
+</vector>
